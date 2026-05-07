@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEE CINEMA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Staatliches&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+
+  <div class="header">
+    <div class="logo">SEE <span>CINEMA</span></div>
+    <div class="header-meta">
+      <span class="live-dot"></span>
+      <span id="hdate"></span>
+    </div>
+  </div>
+
+  <div class="filters-wrap">
+    <div class="filters" id="filters"></div>
+  </div>
+
+  <div id="status-bar" class="status-bar" style="display:none">
+    <span id="status-msg"></span>
+    <button class="refresh-btn" id="refresh-btn" onclick="triggerRefresh()">↺ Refresh</button>
+  </div>
+
+  <div id="listings"></div>
+
+  <!-- Film detail drawer -->
+  <div class="drawer" id="drawer">
+    <button class="drawer-close" onclick="closeDrawer()">×</button>
+    <div style="margin-bottom:6px"><span class="film-tag" id="d-tag"></span></div>
+    <div class="drawer-title" id="d-title"></div>
+    <div class="drawer-venue" id="d-venue"></div>
+    <div class="drawer-synopsis" id="d-synopsis"></div>
+    <div class="drawer-times" id="d-times"></div>
+    <button class="cal-btn" id="d-cal">+ Add to Google Calendar</button>
+  </div>
+
+  <div class="footer">showtimes fetched live · verify with venue before traveling · click any film for details</div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
